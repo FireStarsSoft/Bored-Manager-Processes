@@ -2,6 +2,24 @@
 
 All notable changes to the Processes module. Versions are independent of the app's.
 
+## 2.0.7
+
+- **The module now lives in its own repository** and is installed rather than
+  shipped: [FireStarsSoft/Bored-Manager-Processes](https://github.com/FireStarsSoft/Bored-Manager-Processes).
+  Bored Manager 0.4.3 is the first release that does not bundle it - get it
+  from Settings → Modules (the official list, `FireStarsSoft/Bored-Manager-Processes`, or the
+  release zip). An install that already has the bundled version keeps working
+  untouched across the app update, and there is nothing to carry over when it
+  updates to 2.0.7 - this module keeps no state of its own, and nothing about
+  its behaviour, manifest ids or page specs changed here.
+- README: an Installing section, since the module is no longer in the app
+  download, and a link back to the repository.
+- `minAppVersion` raised from `0.0.1` to **0.4.0**. Nothing in the module needs
+  the newer app - `0.0.1` was simply never true (a v2 manifest needs 0.3.0) and
+  had never been revisited. 0.4.0 is the oldest release this module is built
+  and tested against: the vendored SDK is pinned at the app's v0.4.2, and CI
+  has no older app to run it on.
+
 ## 2.0.6
 
 - Sub services: the empty-state text claimed the page shows what runs "there"

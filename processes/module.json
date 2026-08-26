@@ -2,10 +2,10 @@
   "apiVersion": 2,
   "id": "processes",
   "name": "Processes",
-  "version": "2.0.6",
+  "version": "2.0.7",
   "description": "A sortable, filterable process table with a glances-style system detail strip, plus kill (SIGTERM/SIGKILL) and renice.",
   "author": "Bored Manager",
-  "minAppVersion": "0.0.1",
+  "minAppVersion": "0.4.0",
   "entries": {
     "main": "main/index.ts"
   },
