@@ -1,6 +1,6 @@
 # Processes
 
-The process table: what is running, what it costs, and the two things you want to do about it.
+Inspect process CPU and memory use, send TERM or KILL, and change process niceness.
 
 ## Installing
 
